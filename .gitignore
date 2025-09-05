@@ -1,0 +1,4 @@
+#ignore 
+__pylance__/
+venv/
+.env
